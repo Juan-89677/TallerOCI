@@ -1,4 +1,8 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker Juan Carlos
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker 
+* **Estudiante:** Juan Carlos
+* **Curso:** Ingeniería de Software - Segundo semestre
+* **Fecha:** 2/12/2026
+* **Repositorio:** 
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
