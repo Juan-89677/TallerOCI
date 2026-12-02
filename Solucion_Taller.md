@@ -30,5 +30,6 @@ abrí la terminal de visual studio Code con Docker Desktop encendido y ejecuté 
 
 ### Paso 8:
 <img width="960" height="490" alt="image" src="https://github.com/user-attachments/assets/4be8609e-e0bf-4ad8-a003-49f521b1c26d" />
+
 abrí el navegador y entré a http://localhost:8080 para comprobar que la aplicación web ya estaba respondiendo directamente desde el contenedor Docker. Como se ve en la pantalla, pude iniciar sesión con el acceso simulado (juancarlospadilla67) y cargar la interfaz principal con los módulos de Empresas y Materiales, confirmando que el redireccionamiento del puerto 8080 local al 5000 del contenedor y la conexión con Oracle Cloud funcionaron sin ningún error.
 
