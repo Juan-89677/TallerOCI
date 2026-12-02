@@ -1,5 +1,4 @@
-<img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/11ead00d-9701-49a0-acb6-0b1fd4def30c" />
-<img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/cccca055-e643-494c-a265-c9fcf86ad48e" />
+
 # Solucion Taller
 ### Paso 1:
 <img width="1210" height="506" alt="image" src="https://github.com/user-attachments/assets/c9d359f7-63a3-4cf4-9e00-f9404d677f03" />
