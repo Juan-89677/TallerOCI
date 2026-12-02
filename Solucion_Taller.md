@@ -1,1 +1,12 @@
-# Solcion Taller
+# Solucion Taller
+### Paso 1:
+<img width="1210" height="506" alt="image" src="https://github.com/user-attachments/assets/c9d359f7-63a3-4cf4-9e00-f9404d677f03" />
+En esta captura abrí el proyecto en VS Code para revisar sus carpetas y crear el archivo de configuración de la base de datos. En el panel izquierdo comprobé que se descargaron bien la carpeta frontend (con la parte visual de la página), el archivo app.py (el código en Python que conecta con Oracle) y requirements.txt (las librerías necesarias). Además, usé el archivo de ejemplo env.example como guía para crear mi propio archivo .env (que aparece marcado en verde con una U porque Git lo ignora para mantener mis contraseñas seguras). No tuve ningún problema en este paso
+
+### Paso 2:
+<img width="1284" height="564" alt="image" src="https://github.com/user-attachments/assets/1c70c78e-7a4f-4fd5-ab7f-982ab46ca27a" />
+Aquí entré a mi base de datos en Oracle Cloud para revisar que todo estuviera bien antes de conectarla con Python. Miré que el estado dijera Available y revisé abajo en la parte de Network que no pidiera el wallet (Not required en mTLS) y que la lista de IPs permitidas estuviera activa, para asegurarme de que mi computador sí se pudiera conectar sin bloqueos. Todo estaba bien configurado y no tuve ningún error
+
+### Paso 3:
+<img width="1919" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/e2e60eab-89ae-45fe-9536-6882459a36f8" />
+abrí la terminal de VS Code para preparar el proyecto y encender el servidor local. Primero creé el entorno virtual .venv e instalé las librerías de requirements.txt (como Flask y oracledb), y después arranqué la aplicación ejecutando app.py. Como se ve en la consola de abajo, el servidor quedó corriendo en el puerto 5000 y empezó a responder bien (con códigos 200 y 201) cuando entré desde el navegador a revisar el estado y a guardar los primeros datos. No tuve ningún fallo y la conexión con Oracle funcionó a la primera
