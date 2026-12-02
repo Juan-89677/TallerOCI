@@ -18,3 +18,11 @@ Aquí (correspondiente al Paso 4.2) abrí el navegador y entré a http://localho
 ### Paso 5:
 <img width="1912" height="1012" alt="imagen" src="https://github.com/user-attachments/assets/22563e51-7f27-4d81-b213-4ded6aac9994" />
  entré a Database Actions > SQL en Oracle Cloud usando el usuario ECORED y ejecuté SELECT * FROM materiales; para revisar directamente en la base de datos si lo que había guardado desde la página web realmente había quedado registrado en la nube. Como se ve en la tabla de resultados de abajo, apareció el registro con ID_MATERIAL = 1, vinculado al ID_EMPRESA = 1 (Reciclar Bogotá), con los 80 kg de Cartón en Bodega principal. Esto me confirmó que la página web y la base de datos en Oracle se estaban comunicando bien y guardando la información relacionada correctamente, sin ningún error
+
+### Paso 6:
+<img width="767" height="324" alt="image" src="https://github.com/user-attachments/assets/c0a3ba4e-9be2-447a-a423-cc8fe5515354" />
+creé en la carpeta principal del proyecto el archivo dockerfile (sin extensión) con todas las instrucciones para empaquetar la aplicación dentro de Docker. Ahí definí que usara la base ligera python:3.12-slim, creara la carpeta de trabajo /app, instalara las librerías de requirements.txt, copiara el código del backend (app.py) junto con el frontend/, abriera el puerto 5000 y arrancara la aplicación automáticamente con python app.py. Todo quedó bien escrito y sin ningún error
+
+### Paso 7:
+
+
