@@ -10,3 +10,7 @@ Aquí entré a mi base de datos en Oracle Cloud para revisar que todo estuviera 
 ### Paso 3:
 <img width="1919" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/e2e60eab-89ae-45fe-9536-6882459a36f8" />
 abrí la terminal de VS Code para preparar el proyecto y encender el servidor local. Primero creé el entorno virtual .venv e instalé las librerías de requirements.txt (como Flask y oracledb), y después arranqué la aplicación ejecutando app.py. Como se ve en la consola de abajo, el servidor quedó corriendo en el puerto 5000 y empezó a responder bien (con códigos 200 y 201) cuando entré desde el navegador a revisar el estado y a guardar los primeros datos. No tuve ningún fallo y la conexión con Oracle funcionó a la primera
+
+### Paso 4
+<img width="1919" height="1038" alt="imagen" src="https://github.com/user-attachments/assets/ff8c9640-411b-434d-8319-5a7a786daae0" />
+Aquí (correspondiente al Paso 4.2) abrí el navegador y entré a http://localhost:5000/api/estado para probar si el servidor en Python realmente lograba conectarse con la base de datos en Oracle Cloud. La página me respondió con {"esquema":"ECORED","estado":"ok"}, lo que confirma que la conexión por TLS quedó bien configurada, que el usuario ECORED entró sin problema y que todo estaba listo para empezar a guardar datos desde la página. No hubo ningún error en este paso
