@@ -4,7 +4,7 @@
 * **Fecha:** 2/12/2026
 * **Repositorio:** https://github.com/Juan-89677/TallerOCI
 <img width="596" height="335" alt="image" src="https://github.com/user-attachments/assets/81c05566-e194-4b17-85a2-442086d700bf" />
-
+<img width="1919" height="1079" alt="imagen" src="https://github.com/user-attachments/assets/1ec98364-0279-4a0f-8470-0199457a8f2f" />
 ## Objetivo 
 Registrar y consultar empresas y materiales desde una aplicación web conectada a Oracle Autonomous Database, probarla desde VS Code y ejecutarla en Docker Desktop.
 
