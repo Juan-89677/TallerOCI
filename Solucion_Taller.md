@@ -1,3 +1,5 @@
+<img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/11ead00d-9701-49a0-acb6-0b1fd4def30c" />
+<img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/cccca055-e643-494c-a265-c9fcf86ad48e" />
 # Solucion Taller
 ### Paso 1:
 <img width="1210" height="506" alt="image" src="https://github.com/user-attachments/assets/c9d359f7-63a3-4cf4-9e00-f9404d677f03" />
@@ -24,5 +26,10 @@ Aquí (correspondiente al Paso 4.2) abrí el navegador y entré a http://localho
 creé en la carpeta principal del proyecto el archivo dockerfile (sin extensión) con todas las instrucciones para empaquetar la aplicación dentro de Docker. Ahí definí que usara la base ligera python:3.12-slim, creara la carpeta de trabajo /app, instalara las librerías de requirements.txt, copiara el código del backend (app.py) junto con el frontend/, abriera el puerto 5000 y arrancara la aplicación automáticamente con python app.py. Todo quedó bien escrito y sin ningún error
 
 ### Paso 7:
+<img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/4ecec3bb-339e-4cee-aeec-6e6925cf0703" />
+abrí la terminal de VS Code con Docker Desktop encendido y ejecuté docker build -t ecored-oracle:v1 . para construir la imagen de mi aplicación a partir del archivo dockerfile. Como se ve en la consola de abajo, se ejecutaron todos los pasos de construcción sin ningún fallo (instalando las librerías y copiando los archivos) y, al comprobar con docker images, confirmé que la imagen ecored-oracle:v1 quedó creada y guardada en mi computador lista para arrancarse
 
+### Paso 8:
+<img width="960" height="490" alt="image" src="https://github.com/user-attachments/assets/4be8609e-e0bf-4ad8-a003-49f521b1c26d" />
+abrí el navegador y entré a http://localhost:8080 para comprobar que la aplicación web ya estaba respondiendo directamente desde el contenedor Docker. Como se ve en la pantalla, pude iniciar sesión con el acceso simulado (juancarlospadilla67) y cargar la interfaz principal con los módulos de Empresas y Materiales, confirmando que el redireccionamiento del puerto 8080 local al 5000 del contenedor y la conexión con Oracle Cloud funcionaron sin ningún error.
 
