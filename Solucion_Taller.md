@@ -26,7 +26,7 @@ creé en la carpeta principal del proyecto el archivo dockerfile (sin extensión
 
 ### Paso 7:
 <img width="1919" height="1075" alt="imagen" src="https://github.com/user-attachments/assets/4ecec3bb-339e-4cee-aeec-6e6925cf0703" />
-abrí la terminal de VS Code con Docker Desktop encendido y ejecuté docker build -t ecored-oracle:v1 . para construir la imagen de mi aplicación a partir del archivo dockerfile. Como se ve en la consola de abajo, se ejecutaron todos los pasos de construcción sin ningún fallo (instalando las librerías y copiando los archivos) y, al comprobar con docker images, confirmé que la imagen ecored-oracle:v1 quedó creada y guardada en mi computador lista para arrancarse
+abrí la terminal de visual studio Code con Docker Desktop encendido y ejecuté docker build -t ecored-oracle:v1 . para construir la imagen de mi aplicación a partir del archivo dockerfile. Como se ve en la consola de abajo, se ejecutaron todos los pasos de construcción sin ningún fallo (instalando las librerías y copiando los archivos) y, al comprobar con docker images, confirmé que la imagen ecored-oracle:v1 quedó creada y guardada en mi computador lista para arrancarse
 
 ### Paso 8:
 <img width="960" height="490" alt="image" src="https://github.com/user-attachments/assets/4be8609e-e0bf-4ad8-a003-49f521b1c26d" />
